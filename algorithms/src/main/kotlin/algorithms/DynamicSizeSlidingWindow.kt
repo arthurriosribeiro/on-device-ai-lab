@@ -6,11 +6,13 @@ import readNumberList
 
 object DynamicSizeSlidingWindow {
     internal fun startDynamicSizeSlidingWindowProgram() {
+        println("=====================================================================================================")
         println(
             "Welcome to the Dynamic-Size Sliding Window! Unlike the regular Sliding Window you'll provide a " +
                     "target and the program will find the smallest window whose sum - even if it's only one number - will be " +
                     "greater than or equal to the target. Also, you must provide a number list with just positive numbers."
         )
+        println("=====================================================================================================")
 
         val numbers = readNumberList(onlyPositiveNumbers = true, listSize = 1)
         val target = readFloat("Provide a positive target: ", onlyPositiveNumbers = true)

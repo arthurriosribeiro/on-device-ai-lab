@@ -11,6 +11,7 @@ private fun startProgram() {
         "Two pointers Sum",
         "Sliding Window",
         "Dynamic-Size Sliding Window",
+        "Unique Substring",
         "Exit"
     )
 
@@ -31,7 +32,7 @@ private fun startProgram() {
                 println("Please, enter a valid option.\n")
             }
 
-            option == 4 -> {
+            option == 5 -> {
                 println("\nExiting program. Farewell!")
                 break
             }
