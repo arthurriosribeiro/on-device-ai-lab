@@ -1,3 +1,16 @@
+fun readString(prompt: String) : String {
+    while (true) {
+        print(prompt)
+        val input = readlnOrNull()
+
+        if (input.isNullOrEmpty()) {
+            println("\nPlease, provide a valid and non-empty input.\n")
+        } else {
+            return input
+        }
+    }
+}
+
 fun readNumberList(onlyPositiveNumbers: Boolean = false, listSize: Int = 4): List<Float> {
     while (true) {
         print("Provide a number list separated by commas with at least $listSize number(s): ")
@@ -7,7 +20,7 @@ fun readNumberList(onlyPositiveNumbers: Boolean = false, listSize: Int = 4): Lis
 
         if (numberList != null) {
             if (onlyPositiveNumbers && numberList.any { it <= 0 }) {
-                println("\nPlease, provide a number list containing just positive numbers\n")
+                println("\nPlease, provide a number list containing just positive numbers.\n")
             } else {
                 return numberList
             }

@@ -1,6 +1,7 @@
 import algorithms.DynamicSizeSlidingWindow
 import algorithms.SlidingWindow
 import algorithms.TwoPointerSum
+import algorithms.UniqueSubstring
 
 fun main() {
     startProgram()
@@ -49,5 +50,6 @@ private fun chooseAlgorithm(option: Int) {
         1 -> TwoPointerSum.startTwoPointersProgram()
         2 -> SlidingWindow.startSlidingWindowProgram()
         3 -> DynamicSizeSlidingWindow.startDynamicSizeSlidingWindowProgram()
+        4 -> UniqueSubstring.startUniqueSubstring()
     }
 }
